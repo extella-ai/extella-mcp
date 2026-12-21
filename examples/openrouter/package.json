@@ -1,0 +1,15 @@
+{
+  "name": "extella-openrouter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node agent.mjs"
+  },
+  "dependencies": {
+    "@openrouter/agent": "1.3.2",
+    "@openrouter/mcp": "1.1.10"
+  },
+  "description": "Extella + OpenRouter Agent SDK example",
+  "license": "MIT"
+}
