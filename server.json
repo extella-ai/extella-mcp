@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.extella-ai/extella",
+  "title": "Extella",
+  "description": "Execution layer for AI agents: the model writes a deterministic program once, then reuses it.",
+  "websiteUrl": "https://extella.ai",
+  "repository": {
+    "url": "https://github.com/extella-ai/extella-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.extella.ai/mcp/",
+      "headers": [
+        {
+          "name": "X-Auth-Token",
+          "description": "Extella API token. Create it in the Extella app: Library, System, Tokens.",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "X-Agent-Id",
+          "description": "Id of the Extella agent the token belongs to, for example agent_...",
+          "isRequired": true
+        },
+        {
+          "name": "X-Profile-Id",
+          "description": "Extella profile. Leave as default.",
+          "value": "default"
+        }
+      ]
+    }
+  ]
+}
