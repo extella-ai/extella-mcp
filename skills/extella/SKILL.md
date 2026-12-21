@@ -17,4 +17,4 @@ Extella connects AI models, software tools and devices into working systems. A p
 
 ## Connect the tools
 
-The tools come from the Extella MCP server, `https://api.extella.ai/mcp/`. It needs an Extella token (Extella app: Library > System > Tokens) and the agent id the token belongs to. See the README next to this skill for the Msty Studio Toolbox setup.
+The tools come from the Extella MCP server, `https://api.extella.ai/mcp/`. It needs an Extella token (Extella app: Library > System > Tokens) and the agent id the token belongs to. Setup for Msty Studio: examples/msty/README.md in github.com/extella-ai/extella-mcp.
