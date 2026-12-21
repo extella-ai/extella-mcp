@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.extella-ai/extella",
   "title": "Extella",
-  "description": "Execution layer for AI agents: the model writes a deterministic program once, then reuses it.",
+  "description": "Small models get frontier accuracy at a fraction of the cost: solved tasks become checked programs.",
   "websiteUrl": "https://extella.ai",
   "repository": {
     "url": "https://github.com/extella-ai/extella-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
