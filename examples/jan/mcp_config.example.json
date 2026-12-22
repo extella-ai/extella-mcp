@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "extella": {
+      "type": "http",
+      "url": "https://api.extella.ai/mcp/",
+      "headers": {
+        "X-Auth-Token": "<your Extella token>",
+        "X-Agent-Id": "<agent id>",
+        "X-Profile-Id": "default"
+      },
+      "active": true
+    }
+  },
+  "mcpSettings": {
+    "toolCallTimeoutSeconds": 120,
+    "enableSmartToolRouting": false
+  }
+}
