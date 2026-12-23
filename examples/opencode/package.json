@@ -20,7 +20,8 @@
   ],
   "scripts": {
     "build": "tsc -p .",
-    "test": "tsc -p . && node test/smoke.mjs"
+    "test": "tsc -p . && node test/smoke.mjs",
+    "prepublishOnly": "npm test"
   },
   "license": "MIT",
   "homepage": "https://extella.ai",
