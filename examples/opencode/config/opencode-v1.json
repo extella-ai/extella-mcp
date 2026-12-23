@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "extella": {
+      "type": "remote",
+      "url": "https://api.extella.ai/mcp/",
+      "enabled": true,
+      "oauth": false,
+      "headers": {
+        "X-Auth-Token": "{env:EXTELLA_API_TOKEN}",
+        "X-Agent-Id": "{env:EXTELLA_AGENT_ID}",
+        "X-Profile-Id": "default"
+      }
+    }
+  },
+  "tools": {
+    "extella_create_agent": false,
+    "extella_delete_*": false,
+    "extella_remove_*": false
+  },
+  "instructions": ["~/.config/opencode/extella.md"]
+}

@@ -1,0 +1,29 @@
+// Extella in OpenCode V2 without the plugin. Merge into ~/.config/opencode/opencode.jsonc (all projects)
+// or opencode.jsonc in a project. Put config/extella.md at ~/.config/opencode/extella.md.
+// EXTELLA_API_TOKEN: an Extella agent token (not the account token).
+// EXTELLA_AGENT_ID: the agent id for that token, printed by Extella's token check (see README).
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "extella": {
+        "type": "remote",
+        "url": "https://api.extella.ai/mcp/",
+        "oauth": false,
+        "codemode": false,
+        "headers": {
+          "X-Auth-Token": "{env:EXTELLA_API_TOKEN}",
+          "X-Agent-Id": "{env:EXTELLA_AGENT_ID}",
+          "X-Profile-Id": "default"
+        }
+      }
+    }
+  },
+  // Hides Extella tools that create agents or delete data.
+  "permissions": [
+    { "action": "extella_create_agent", "resource": "*", "effect": "deny" },
+    { "action": "extella_delete_*", "resource": "*", "effect": "deny" },
+    { "action": "extella_remove_*", "resource": "*", "effect": "deny" }
+  ],
+  "instructions": ["~/.config/opencode/extella.md"]
+}

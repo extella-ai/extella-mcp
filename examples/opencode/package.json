@@ -1,0 +1,49 @@
+{
+  "name": "opencode-extella",
+  "version": "0.1.0",
+  "description": "Extella for OpenCode V2: connects Extella's MCP with an agent token, hides tools that delete data, and tells the model to look for an existing Extella expert before calculating or checking rules itself.",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "config"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "mcp",
+    "extella"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "tsc -p . && node test/smoke.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://extella.ai",
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.6.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@opencode/plugin": "2.6.3",
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3",
+    "zod": "3.25.76"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/extella-ai/extella-mcp.git",
+    "directory": "examples/opencode"
+  },
+  "bugs": {
+    "url": "https://github.com/extella-ai/extella-mcp/issues"
+  },
+  "author": "Extella <https://extella.ai>"
+}
