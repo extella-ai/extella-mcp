@@ -1,0 +1,20 @@
+{
+  "name": "extella-ai-sdk",
+  "version": "0.1.0",
+  "description": "Extella tools for the Vercel AI SDK: your agent finds a saved program (an Extella expert) and runs it, or writes one once and saves it, so rules are applied exactly on every run, even with small models.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "tsc -p . && node test/smoke.mjs"
+  },
+  "keywords": ["ai", "ai-sdk", "vercel", "tools", "agents", "extella", "small-models"],
+  "license": "MIT",
+  "homepage": "https://extella.ai",
+  "engines": { "node": ">=20" },
+  "peerDependencies": { "ai": ">=6.0.0", "zod": "^3.25.0 || ^4.0.0" },
+  "devDependencies": { "ai": "7.1.14", "zod": "4.6.7", "typescript": "5.9.3", "@types/node": "22.20.8" }
+}
