@@ -53,4 +53,4 @@ The same script works with a local OpenAI-compatible server such as LM Studio: `
 | Agent SDK + Extella MCP | 38 s |
 | Python, chat completions | 43 s |
 
-Keys are read from the environment or from files and are never printed or sent to the model. Requests carry OpenRouter app attribution headers for `https://extella.ai`.
+Keys are read from the environment or from files and are never printed or sent to the model. Requests carry OpenRouter app attribution headers (`HTTP-Referer: https://extella.ai`, `X-OpenRouter-Title: Extella`, categories `cli-agent,personal-agent`), so usage shows on the Extella app page in OpenRouter rankings. If you build your own app from this example, put your own site and name there.

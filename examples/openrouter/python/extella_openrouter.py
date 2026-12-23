@@ -33,7 +33,7 @@ OPENROUTER_URL = "https://openrouter.ai/api/v1"
 APP_HEADERS = {
     "HTTP-Referer": "https://extella.ai",
     "X-OpenRouter-Title": "Extella",
-    "X-OpenRouter-Categories": "agent-framework,workflow-automation",
+    "X-OpenRouter-Categories": "cli-agent,personal-agent",
 }
 
 SYSTEM = (

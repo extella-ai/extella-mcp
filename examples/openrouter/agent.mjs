@@ -48,7 +48,7 @@ const client = new OpenRouter({
   apiKey: secret('OPENROUTER_API_KEY'),
   httpReferer: 'https://extella.ai',
   appTitle: 'Extella',
-  appCategories: 'agent-framework,workflow-automation',
+  appCategories: 'cli-agent,personal-agent',
 });
 
 const mcp = await createMCPTools({
