@@ -1,0 +1,30 @@
+name: extella
+type: remote
+meta:
+  category: ai
+  tags:
+    - ai
+    - agents
+    - automation
+    - small-models
+    - remote
+about:
+  title: Extella
+  description: Execution layer for AI agents. The model writes a deterministic program (an Extella expert) once, then the program applies the rules every time, so small local models get accurate, repeatable results.
+  icon: https://www.google.com/s2/favicons?domain=extella.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.extella.ai/mcp/
+  headers:
+    X-Auth-Token: "${EXTELLA_API_TOKEN}"
+    X-Agent-Id: "${EXTELLA_AGENT_ID}"
+    X-Profile-Id: "default"
+config:
+  description: Use an agent token from your Extella account, not the account token (with an account token Extella Desktop asks for permission on every run). The agent id is returned for that token by Extella's token check.
+  secrets:
+    - name: extella.api_token
+      env: EXTELLA_API_TOKEN
+      example: <YOUR_EXTELLA_AGENT_TOKEN>
+    - name: extella.agent_id
+      env: EXTELLA_AGENT_ID
+      example: <YOUR_EXTELLA_AGENT_ID>
